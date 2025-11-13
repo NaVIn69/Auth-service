@@ -1,0 +1,12 @@
+{
+  "name": "auth-services",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "navin kumar",
+  "license": "ISC",
+  "description": "User Management Services"
+}

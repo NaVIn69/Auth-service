@@ -1,1 +1,0 @@
-console.log(" Auth services is running")
